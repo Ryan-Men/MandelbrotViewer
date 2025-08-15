@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mandelbrot Explorer | Gary Mendoza Quirós</title>
+  <meta name="description" content="Visor interactivo de la fractal de Mandelbrot. Zoom, paneo y colores." />
+  <meta name="theme-color" content="#0f0f0f" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__wrap">
+      <a class="brand" href="#">GMQ<span>.</span></a>
+      <nav aria-label="principal" class="menu">
+        <strong class="ttl">Mandelbrot Viewer</strong>
+        <a class="link" href="../index.html">← Volver al portafolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container">
+    <section class="section">
+      <div class="canvas-wrap">
+        <canvas id="view"></canvas>
+
+  <!-- HUD flotante -->
+        <div class="hud">
+          <div class="pill">Rueda = zoom | Arrastrar = mover | D = reset</div>
+        </div>
+
+  <!-- Botón de pantalla completa -->
+        <button id="fs-btn" class="fullscreen-btn">⛶ Fullscreen</button>
+
+  <!-- Créditos -->
+        <div class="credit">by Gary Mendoza Quirós</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="mandelbrot.js" defer></script>
+</body>
+</html>

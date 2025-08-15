@@ -1,0 +1,92 @@
+/* Estilo oscuro minimal, compatible con portfolio */
+:root{
+  --bg:#0f0f0f;
+  --surface:#161616;
+  --text:#e9e9e9;
+  --muted:#b3b3b3;
+  --accent:#3f9cff;
+  --border:#262626;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  text-rendering: optimizeLegibility;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1100px; margin-inline:auto; padding-inline:1rem}
+.section{padding:1rem 0 2rem}
+.nav{
+  position:sticky; top:0; z-index:10;
+  background:color-mix(in oklab, var(--bg), #000 20%);
+  border-bottom:1px solid var(--border);
+  backdrop-filter: blur(8px);
+}
+.hud {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+  z-index: 10;
+}
+.nav__wrap{display:flex; align-items:center; justify-content:space-between; height:64px;}
+.brand{font-weight:700; letter-spacing:.5px}
+.brand span{color:var(--accent)}
+.menu{display:flex; align-items:center; gap:1rem}
+.ttl{opacity:.9}
+.canvas-wrap {
+  position: fixed;
+  inset: 0; /* ocupa toda la ventana */
+  background: #0b0b0b;
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
+}
+#view {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.pill{
+    background: rgba(0,0,0,0.5);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: .35rem .6rem;
+    border-radius: 999px;
+    font-size: .85rem;
+    user-select: none;
+}
+.fullscreen-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.5);
+  border: 1px solid var(--border);
+  color: white;
+  padding: .4rem .6rem;
+  border-radius: .5rem;
+  cursor: pointer;
+  z-index: 10;
+}
+.credit{
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  color: #c9c9c9;
+  opacity: .9;
+  font-size: .9rem;
+  text-shadow: 0 1px 0 #0007;
+  background: rgba(0,0,0,0.5);
+  border: 1px solid var(--border);
+  padding: .25rem .5rem;
+  border-radius: .5rem;
+  z-index: 10;
+}
+.main{padding-top:1rem}
